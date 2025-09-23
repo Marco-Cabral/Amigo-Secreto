@@ -31,7 +31,6 @@ Você pode acessar o jogo online aqui:
 2. A lista de amigos será atualizada automaticamente.
 3. Clique em **Sortear amigo** para escolher aleatoriamente um nome.
 4. O amigo sorteado será exibido na tela e removido da lista.
-5. Clique em **Reiniciar** para limpar toda a lista e começar novamente.
 
 ---
 
@@ -42,8 +41,7 @@ O projeto utiliza **JavaScript puro** para manipulação de DOM e arrays:
 * **Adicionar amigo:** valida o input e adiciona nomes ao array `nomeAmigo`.
 * **Exibir lista:** percorre o array e cria elementos `<li>` dinamicamente dentro da `<ul>`.
 * **Sortear amigo:** escolhe aleatoriamente um nome do array, mostra no resultado e remove da lista.
-* **Reiniciar jogo:** zera o array, limpa a lista e o resultado, preparando o jogo para um novo ciclo.
-
+  
 O foco do projeto foi exercitar lógica de programação, manipulação do DOM e boas práticas de organização de funções.
 
 ---
