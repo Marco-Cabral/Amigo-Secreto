@@ -1,7 +1,3 @@
-Perfeito! Aqui está uma versão do README no mesmo estilo, mas com **espaços vagos** para você inserir seus próprios links e imagens:
-
----
-
 # 🎁 Amigo Secreto
 
 Projeto desenvolvido durante o curso **NextOne da Alura + Oracle**, com o objetivo de praticar lógica de programação em **JavaScript**.
@@ -53,9 +49,3 @@ O foco do projeto foi exercitar lógica de programação, manipulação do DOM e
 ## ⚖️ Licença
 
 MIT License
-
----
-
-Se você quiser, posso também criar uma versão **com cores, emojis e separadores mais visuais**, deixando o README mais chamativo e moderno para o GitHub.
-
-Quer que eu faça essa versão aprimorada?
