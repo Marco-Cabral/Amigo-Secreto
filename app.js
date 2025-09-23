@@ -43,4 +43,4 @@ function reiniciarJogo() {      // Reinicia o jogo, limpando tudo
     document.querySelector('#listaAmigos').innerHTML = '';      // limpa lista resuatado e amigos 
     document.querySelector('#resultado').innerHTML = '';        //       ||           ||
     document.querySelector('#amigo').value = '';                //       ||           ||
-} teste
+}
